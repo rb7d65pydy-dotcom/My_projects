@@ -1,0 +1,21 @@
+body {
+  background: #2b2b2b;
+  color: #ffffff;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #4da3ff;
+}
+
+.prayer {
+  background: #3a3a3a;
+  margin: 10px auto;
+  padding: 14px;
+  border-radius: 10px;
+  max-width: 320px;
+  display: flex;
+  justify-content: space-between;
+}
